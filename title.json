@@ -20,7 +20,16 @@
   },
   "build": {
     "recipe": "function-native",
-    "function_arguments": [],
+    "function_arguments": [
+      "function_native.pad_read",
+      "function_native.no_rel",
+      "function_native.no_rel",
+      "function_native.no_wait",
+      "function_native.no_wait",
+      "function_native.no_wait",
+      "function_native.thread_save",
+      "function_native.thread_rfi"
+    ],
     "gba_link": {
       "archive": "GC4Sword_usa/Agb/client_thread.arc",
       "member": "client_thread.bin",
@@ -33,8 +42,17 @@
       "entries": {
         "0x02025800": "arm",
         "0x020258fc": "arm",
-        "0x02025a0c": "thumb"
-      }
+        "0x02025a0c": "thumb",
+        "0x020000e0": "arm"
+      },
+      "ports": 4
     }
+  },
+  "function_native": {
+    "pad_read": "0x8004e724",
+    "no_rel": 0,
+    "no_wait": 0,
+    "thread_save": "0x80045688",
+    "thread_rfi": "0x800419a8"
   }
 }
