@@ -1,0 +1,30 @@
+{
+  "name": "The Legend of Zelda: Four Swords Adventures",
+  "disc_id": "G4SE01",
+  "revision": 0,
+  "disc_number": 0,
+  "disc_size": 1459978240,
+  "disc_sha256": "76207f62477485a0a79eaca7a2ea5a66ebc1b90b495c0a6a34c41a4213ecddce",
+  "dol_sha256": "de0bdc7727cbd50e427918bb7f72cdf81ed6e7ff1a2f8a8ff3c21a347d6b53d5",
+  "apploader_sha256": "1037bbd2761007a8d000d2da585101a861ceddf27210d39348327b9dd3a164a9",
+  "rel_count": 0,
+  "annotation_repository": "https://github.com/999sian/fsa-decomp.git",
+  "annotation_commit": "f90f927be79047d7c7933ef9409e67f47917bd6a",
+  "annotation_config": "config/G4SE01/config.yml",
+  "application": {
+    "executable": "FourSwordsAdventures",
+    "profile_name": "FourSwordsAdventures",
+    "players": 4,
+    "widescreen": false,
+    "receipt": "integrated-title/build.json"
+  },
+  "build": {
+    "recipe": "function-native",
+    "function_arguments": [],
+    "gba_link": {
+      "archive": "GC4Sword_usa/Agb/client_thread.arc",
+      "member": "client_thread.bin",
+      "sha256": "e3d1d63a15458cd903888a7e5a85b44d399b9ff1e40973d1cfb45e53279ff19c"
+    }
+  }
+}
