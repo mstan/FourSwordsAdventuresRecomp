@@ -24,7 +24,17 @@
     "gba_link": {
       "archive": "GC4Sword_usa/Agb/client_thread.arc",
       "member": "client_thread.bin",
-      "sha256": "e3d1d63a15458cd903888a7e5a85b44d399b9ff1e40973d1cfb45e53279ff19c"
+      "sha256": "e3d1d63a15458cd903888a7e5a85b44d399b9ff1e40973d1cfb45e53279ff19c",
+      "expand": {
+        "offset": 616,
+        "address": "0x02025800",
+        "sha256": "d144db5d7e944c2e97b2381a9eb80e43d65fc1eb67453bad6e9b57192b4a11c3"
+      },
+      "entries": {
+        "0x02025800": "arm",
+        "0x020258fc": "arm",
+        "0x02025a0c": "thumb"
+      }
     }
   }
 }
