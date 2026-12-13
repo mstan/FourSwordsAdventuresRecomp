@@ -5,16 +5,17 @@ Four-player support is in development. There is no playable release yet.
 
 ## Developer build
 
-The current submodule pin builds the GameCube baseline only. For linked
-development, initialize the engine checkout recursively and use a GCNLLR
-checkout with handheld support. Set `GCNLLR_CORE_SOURCE_DIR` to a gc-wii-core
-checkout with command-driven serial devices and `GCNLLR_GBA_ROOT` to a
-GBArecomp checkout with embedded multiboot support. Initialize their
-submodules as well. Run the shared title build from this repository root.
+From the repository root, initialize GCNLLR and build with the original USA
+disc image. GCNLLR fetches its pinned GBArecomp revision automatically for
+titles that declare a handheld client. No separate GBA ROM is required.
 
 ```text
-python <engine>/tools/title.py --title title.json build --quality release --disc <original.iso> --bios <firmware-directory> --work-root <external-build-directory>
+git submodule update --init --recursive
+python gcnllr/tools/title.py --title title.json build --quality release --disc <original.iso> --bios <firmware-directory> --work-root <external-build-directory>
 ```
+
+A local development build reached gameplay with four independently controlled
+characters. A disconnect on the way to the map is still under investigation.
 
 The game sends its handheld program over the four serial ports. Each
 controller slot maps to the same numbered handheld. Use the D-pad or left
