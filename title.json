@@ -15,11 +15,22 @@
     "executable": "FourSwordsAdventures",
     "profile_name": "FourSwordsAdventures",
     "players": 4,
-    "widescreen": false,
+    "controller_types": "gba-or-solo-pad",
+    "cover": "assets/boxart.png",
+    "internal_scale": 2,
+    "interpolation_fps": "display",
+    "netplay": true,
+    "pipeline_manifest": "shaders/pipelines.json",
+    "widescreen": true,
+    "handheld_widescreen": true,
     "receipt": "integrated-title/build.json"
   },
   "build": {
     "recipe": "function-native",
+    "hooks": "runtime/hooks.py",
+    "sources": {
+      "DR_NATIVE_TITLE_HUD_SOURCE": "runtime/widescreen.c"
+    },
     "function_arguments": [
       "function_native.pad_read",
       "function_native.no_rel",
@@ -45,6 +56,8 @@
         "0x02025a0c": "thumb",
         "0x020000e0": "arm"
       },
+      "camera_backgrounds": [2, 3],
+      "hud": { "background": 0, "top_rows": 32 },
       "ports": 4
     }
   },

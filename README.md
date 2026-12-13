@@ -1,7 +1,9 @@
 # The Legend of Zelda: Four Swords Adventures
 
 Native GameCube project for the USA disc (G4SE01, revision 0).
-Four-player support is in development. There is no playable release yet.
+The Windows x64 playtest includes the compiled GameCube and handheld runtimes.
+Extract the complete ZIP, open FourSwordsAdventures.exe, and select your
+USA disc image and matching GameCube IPL in the launcher.
 
 ## Developer build
 
@@ -15,13 +17,41 @@ python gcnllr/tools/title.py --title title.json build --quality release --disc <
 ```
 
 A local development build reached gameplay with four independently controlled
-characters. A disconnect on the way to the map is still under investigation.
+characters. Performance, sound and widescreen are under review.
 
-The game sends its handheld program over the four serial ports. Each
+## Controllers
+
+On the launcher's Home page, Player 1's **Type** defaults to **GBA**.
+**Input** selects a physical gamepad or keyboard. Leave unused players on
+**None**. Each connected input gets its own GBA when you press Play.
+For solo play without a handheld window, choose **Gamecube**. Players
+2 through 4 remain hidden until you switch back to **GBA**.
+
+Multiplayer always uses GBAs. Netplay ignores local port assignments
+when connecting the handhelds. The host chooses whether everyone sees
+only their own handheld or all four. Each machine runs every handheld.
+
+The game sends its handheld program over the connected serial ports. Each
 controller slot maps to the same numbered handheld. Use the D-pad or left
 stick for movement, A, B, L, R and Start as labeled, and X or Z for Select.
-In a handheld window, Ctrl+Home restores the default row of four windows.
+In a handheld window, Ctrl+Home restores the default window layout.
 The launcher profile keeps the last handheld layout between sessions.
+
+Use **Mods** to choose **Main screen widescreen** and **Handheld widescreen**
+independently before pressing Play. Both default to **Fit to screen**. Resize
+each window to change its view. A fixed choice of **16:9**, **21:9** or
+**32:9** keeps that shape when the window changes. The handheld choice
+applies to all four players. Turn either mod off for its original framing.
+The main view can show more of the room only where the map extends beyond
+the original camera.
+
+The main screen and GBAs have independent supersampling and frame
+interpolation controls. GBA supersampling increases the internal rendering
+scale for each visible handheld. GBA frame interpolation adds intermediate
+views for camera and sprite motion on high-refresh displays. Both displays
+start with 2x supersampling and interpolation enabled. The GameCube
+display follows the display refresh rate. The game keeps its original
+speed.
 
 The title profile pins [FSA decompilation annotations](https://github.com/999sian/fsa-decomp)
 for the matching USA executable. The Game Boy Advance client belongs to the
