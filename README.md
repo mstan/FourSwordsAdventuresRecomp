@@ -27,3 +27,12 @@ The title profile pins [FSA decompilation annotations](https://github.com/999sia
 for the matching USA executable. The Game Boy Advance client belongs to the
 original disc. Keep all generated sources, game data and firmware outside this
 repository.
+
+## Local review
+
+For an offline development build, use the contents of `qa/lake-hylia.json`
+as the optional `setup` object in the GCNLLR review manifest. Set `build` to
+the native executable SHA-256. Select Four Player Game, pause in the review
+panel during the opening story text, choose **Skip to Lake Hylia**, then
+resume. The shortcut requests the first stage in memory and bypasses the
+map. Play through the opening normally when checking the map connection.

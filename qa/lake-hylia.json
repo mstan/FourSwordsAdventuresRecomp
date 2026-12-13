@@ -1,0 +1,34 @@
+{
+  "label": "Skip to Lake Hylia",
+  "hint": "Select Four Player Game and pause during the opening story text.",
+  "disc_sha256": "76207f62477485a0a79eaca7a2ea5a66ebc1b90b495c0a6a34c41a4213ecddce",
+  "memory": [
+    {
+      "address": "0x8053aaf8",
+      "expected": "80958738"
+    },
+    {
+      "address": "0x80958738",
+      "expected": "8049ef20"
+    },
+    {
+      "address": "0x80958784",
+      "expected": "000000070000000700000000"
+    },
+    {
+      "address": "0x80529f04",
+      "expected": "0000000800000003",
+      "replace": "0000000000000000"
+    },
+    {
+      "address": "0x809587bc",
+      "expected": "00",
+      "replace": "01"
+    },
+    {
+      "address": "0x80958790",
+      "expected": "00000000",
+      "replace": "00000001"
+    }
+  ]
+}
