@@ -27,6 +27,7 @@
   },
   "build": {
     "recipe": "function-native",
+    "selections": {"game_state": true, "render_pipeline": "retail"},
     "hooks": "runtime/hooks.py",
     "sources": {
       "DR_NATIVE_TITLE_HUD_SOURCE": "runtime/widescreen.c"
