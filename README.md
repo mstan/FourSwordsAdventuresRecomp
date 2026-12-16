@@ -3,7 +3,8 @@
 Native GameCube project for the USA disc (G4SE01, revision 0).
 The Windows x64 playtest includes the compiled GameCube and handheld runtimes.
 Extract the complete ZIP, open FourSwordsAdventures.exe, and select your
-USA disc image and matching GameCube IPL in the launcher.
+USA disc image in the launcher. Builds from this revision start without
+`ipl.bin`. Older packages may still ask for a matching GameCube IPL.
 
 ## Developer build
 
@@ -13,7 +14,7 @@ titles that declare a handheld client. No separate GBA ROM is required.
 
 ```text
 git submodule update --init --recursive
-python gcnllr/tools/title.py --title title.json build --quality release --disc <original.iso> --bios <firmware-directory> --work-root <external-build-directory>
+python gcnllr/tools/title.py --title title.json build --quality release --disc <original.iso> --work-root <external-build-directory>
 ```
 
 A local development build reached gameplay with four independently controlled
