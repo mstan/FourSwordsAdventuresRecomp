@@ -20,6 +20,7 @@
     "internal_scale": 2,
     "interpolation_fps": "display",
     "netplay": true,
+    "netplay_name": "Four Swords Adventures",
     "pipeline_manifest": "shaders/pipelines.json",
     "widescreen": true,
     "handheld_widescreen": true,
