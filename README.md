@@ -12,6 +12,9 @@ From the repository root, initialize GCNLLR and build with the original USA
 disc image. GCNLLR fetches its pinned GBArecomp revision automatically for
 titles that declare a handheld client. No separate GBA ROM is required.
 
+Install stable Rust and Cargo on the developer machine for the engine's pinned
+compression library. Players need no Rust installation.
+
 ```text
 git submodule update --init --recursive
 python gcnllr/tools/title.py --title title.json build --quality release --disc <original.iso> --work-root <external-build-directory>
