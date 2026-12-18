@@ -1,5 +1,16 @@
 # The Legend of Zelda: Four Swords Adventures
 
+> [!WARNING]
+> **Early preview — playtesters wanted**
+>
+> This game boots and appears to run well, but hasn’t been tested from start to finish.
+>
+> We’re sharing the source to show what [gcnllr](https://github.com/mstan/gcnllr) can do and find early playtesters. Build from source or [join RAID](https://discord.gg/Ad9BwSzctP) to request a playtest build.
+
+![The Legend of Zelda: Four Swords Adventures gameplay](docs/preview/01-four-players-at-lake-hylia.jpg)
+
+<a href="docs/preview/02-the-castle-bridge.jpg"><img src="docs/preview/02-the-castle-bridge.jpg" width="49%" alt="The Legend of Zelda: Four Swords Adventures — the castle bridge"></a> <a href="docs/preview/03-the-four-links.jpg"><img src="docs/preview/03-the-four-links.jpg" width="49%" alt="The Legend of Zelda: Four Swords Adventures — the four links"></a>
+
 Native GameCube project for the USA disc (G4SE01, revision 0).
 The Windows x64 playtest includes the compiled GameCube and handheld runtimes.
 Extract the complete ZIP, open FourSwordsAdventures.exe, and select your
@@ -70,3 +81,13 @@ the native executable SHA-256. Select Four Player Game, pause in the review
 panel during the opening story text, choose **Skip to Lake Hylia**, then
 resume. The shortcut requests the first stage in memory and bypasses the
 map. Play through the opening normally when checking the map connection.
+
+---
+
+<p align="center">
+  <sub><b>R.A.I.D. — Retro AI Development</b> · a Discord for AI-assisted retro reverse-engineering, decomp &amp; recomp</sub>
+</p>
+
+<p align="center">
+  <a href="https://discord.gg/Ad9BwSzctP"><img src=".github/raid-discord.png" alt="Join the Retro AI Development (R.A.I.D.) Discord" width="200"></a>
+</p>
